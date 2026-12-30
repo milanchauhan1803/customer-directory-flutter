@@ -1,5 +1,7 @@
 # Customer Directory
 
+**Complete project:** Download [Customer_Directory_Flutter.zip](Customer_Directory_Flutter.zip), extract it, and run the commands below from the extracted customer_directory folder. The archive includes Android, iOS and web platform scaffolds. The lib and test folders in this repository are available for direct code review. Static analysis and all seven tests passed, and the Flutter web build was verified. Native Android/iOS builds were not run.
+
 A Flutter take-home app for browsing and searching a customer directory using the public DummyJSON Users API. No credentials or API keys are required.
 
 ## Run locally
